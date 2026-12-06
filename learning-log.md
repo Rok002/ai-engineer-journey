@@ -1,4 +1,5 @@
-# Moj dnevnik ucenja
+# Learning log - Rok
+
 naučil sem se, da je na Poweshellu "ni" in ne "touch",
 da se vrstica, ki čaka na tvoj ukaz imenuje "Prompt",
 da je v atributih mape in datoteke "h" - hidden,
