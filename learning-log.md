@@ -13,3 +13,6 @@ v gitu so veje/branch, da gre iz main v svojo smer in nato lahko z fast-forward 
 v pythonu sam ve kateri tip je podatek,
 7 / 5, naredi v decimalko, 7 // 5 pa zaokroži,
 TypeError = napačen tip, ValueError = napačen podatek za nastavljen tip
+
+v pythonu so zamiki (tab) zelo pomembni, št. zamikov mora bit nastavljeno na 4 spaces,
+vrstni red je povsod pomemben, zato idi po vrsti skozi kodo, da najdeš napake
